@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=SISTA GCS
+GenericName=Station sol robotique (IndoorNav/OutdoorNav)
+Comment=Pilotage et simulation du systeme UGV/UAV SISTA
+Exec=sista-gcs
+Icon=sista-gcs
+Terminal=false
+Categories=Science;Engineering;Robotics;
+StartupNotify=true
