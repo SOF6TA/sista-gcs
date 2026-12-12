@@ -1,4 +1,0 @@
-#!/bin/sh
-# Lanceur installe dans /usr/bin/sista-gcs par le paquet .deb -- demarre le
-# binaire fige PyInstaller installe dans /opt/sista_gcs/.
-exec /opt/sista_gcs/sista_gcs "$@"
